@@ -2,7 +2,7 @@
 
 This is a regurgitation of my "[Signal to Markdown, anyone?](https://www.reddit.com/r/signal/comments/zecv0t/signal_to_markdown_anyone/)" post earlier today on r/signal.
 
-_<disclaimer>I'm not a "real" Developer, more of a scripter in the dark</disclaimer>_
+`<disclaimer>`_I'm not a "real" Developer, more of a scripter in the dark_`</disclaimer>`
 
 I'm creating this Signal to Markdown tool for myself but thinking it may (not) be useful to others.
 
