@@ -14,11 +14,11 @@ I have a terrible memory so I rely on my notes a lot. I may also have ADHD (diag
 
 ## How did I get this silly idea?
 
-A friend has a Matrix server and told me about https://signald.org/ which acts as a bridge to Signal. This got me thinking that I could use that to get my messages. It turns out that with its subscribe command, `signald` dumps everything to JSON and it exports the attachments too (without a file suffix).
+A friend has a Matrix server and told me about https://signald.org/ which acts as a bridge to Signal. This got me thinking that I could use that to get my messages. It turns out that with its `subscribe` command, `signald` dumps everything to JSON and it exports the attachments too (without a file suffix).
 
 ## What have I done so far?
 
-First, I installed `signald` on Docker on Unraid, pointing the output outside of the container to a mounted folder, and figured out how to link it to my "account". I then created a 2-line bash script that runs the `subscribe` command and then every 10 seconds moves the data to a sandbox. After studying a whack of the resulting Signal JSON messages and comparing their contents, I was able to think how I could mark them up.
+First, I installed `signald` on Docker on Unraid, pointing the output outside of the container to a mounted folder, and figured out how to link it to my "account". I then created a 2-line bash script that runs the `subscribe` command and then every 10 seconds moves the data to a sandbox. After studying a whack of the resulting `signald` JSON messages and comparing their contents, I was able to think how I could mark them up.
 
 ## How does it work?
 
